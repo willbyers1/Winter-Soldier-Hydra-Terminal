@@ -1,0 +1,9 @@
+PARÇA ADI: glove-top-detail
+Yüzey (Üçgen) Sayısı: 69120
+Genişlik (X): 52.81 mm
+Derinlik (Y): 106.01 mm
+Yükseklik (Z): 40.77 mm
+Hacim: 15723.50 mm³
+Minimum Koordinatlar (X,Y,Z): [ 199.30667   -59.154533 -201.75427 ]
+Maksimum Koordinatlar (X,Y,Z): [ 252.11797    46.851933 -160.98442 ]
+Ağırlık Merkezi (X,Y,Z): [ 225.80993513   -8.5380603  -181.30660395]

@@ -1,0 +1,9 @@
+PARÇA ADI: fingers-fixed
+Yüzey (Üçgen) Sayısı: 610048
+Genişlik (X): 182.27 mm
+Derinlik (Y): 222.43 mm
+Yükseklik (Z): 101.19 mm
+Hacim: 68982.61 mm³
+Minimum Koordinatlar (X,Y,Z): [ 183.48221 -133.40152 -344.00214]
+Maksimum Koordinatlar (X,Y,Z): [ 365.7558    89.02811 -242.81154]
+Ağırlık Merkezi (X,Y,Z): [ 288.67695335  -12.04230763 -296.88710248]

@@ -1,0 +1,9 @@
+PARÇA ADI: upper-arm-7
+Yüzey (Üçgen) Sayısı: 838642
+Genişlik (X): 295.67 mm
+Derinlik (Y): 228.55 mm
+Yükseklik (Z): 358.26 mm
+Hacim: 535781.06 mm³
+Minimum Koordinatlar (X,Y,Z): [-299.57755  -110.31834   -27.527061]
+Maksimum Koordinatlar (X,Y,Z): [ -3.910217 118.23264  330.73593 ]
+Ağırlık Merkezi (X,Y,Z): [-166.30484313    7.26955378  147.50299001]
