@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan to replace the procedural 3D arm shell with the real winter-soldier-arm.glb asset loaded via GLTFLoader, featuring meter-scale horizontal normalization, automatic Box3 joint pivot hierarchy across UpperArm, LowerArm, GloveDetail, and all 15 Finger nodes, a curved shader-etched Red HYDRA Star decal on UpperArm, fitted internal robotic endoskeleton assemblies for Internal Structure mode, and full 5-mode material routing.",
+  "updatedAt":  "2026-11-13T16:27:34.292873236Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
