@@ -1,0 +1,43 @@
+:root {
+  /* Core Surfaces (Sampled from WINTER-01 Reference) */
+  --ws-void: #020712;
+  --ws-topbar: #040c1e;
+  --ws-panel: #06122e;
+  --ws-panel-2: #0a1b45;
+  --ws-panel-3: #0f2760;
+
+  /* Royal & Electric Blue Spectrum */
+  --ws-glow: #0f3fa8;
+  --ws-electric: #1f56e6;
+  --ws-tile-active: #275fd9;
+  --ws-cyan: #39c5f5;
+  --ws-cyan-bright: #72dfff;
+
+  /* Selection & Alert Accents */
+  --ws-olive: #c9bc4a;
+  --ws-olive-bg: #5e5a1c;
+  --ws-olive-dim: #3d3b14;
+  --ws-red: #b01e1e;
+  --ws-red-dark: #5e1111;
+
+  /* Typography */
+  --ws-text: #cfe0ff;
+  --ws-text-bright: #eef4ff;
+  --ws-text-dim: #6f8bc4;
+  --ws-text-muted: #4b6599;
+
+  /* Borders */
+  --ws-border: #15316b;
+  --ws-border-bright: #2a63d4;
+
+  /* Semantic Status */
+  --ws-ok: #37c98a;
+  --ws-warn: #e7b84c;
+  --ws-crit: #e45b5b;
+  --ws-disabled: #64748b;
+
+  /* Font Stacks */
+  --font-display: 'Rajdhani', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
