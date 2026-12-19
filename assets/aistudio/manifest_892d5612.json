@@ -1,0 +1,16 @@
+{
+  "source": { "url": "", "author": "", "license": "" },
+  "assumed_unit": "mm",
+  "unit_note": "unverified - inspect-stl.mjs must confirm",
+  "parts": [
+    { "file": "models/upper-arm-7.stl", "role_hypothesis": "upper-arm",
+      "notes": "shoulder cap / star relief included? unknown" },
+    { "file": "models/lower-arm-7.stl", "role_hypothesis": "forearm",
+      "notes": "does it include the wrist? unknown" },
+    { "file": "models/glove-top-detail.stl", "role_hypothesis": "back-of-hand / glove detail plate",
+      "notes": "role unclear - agent must determine" },
+    { "file": "models/fingers-fixed.stl", "role_hypothesis": "fingers (+thumb?)",
+      "notes": "'fixed' suggests a mesh repair. separate segments or fused? laid flat for printing?" }
+  ],
+  "known_gaps": ["no dedicated palm/wrist file", "left/right handedness unverified"]
+}

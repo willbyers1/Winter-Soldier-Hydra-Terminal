@@ -1,0 +1,9 @@
+PARÇA ADI: lower-arm-7
+Yüzey (Üçgen) Sayısı: 540744
+Genişlik (X): 261.53 mm
+Derinlik (Y): 154.97 mm
+Yükseklik (Z): 251.04 mm
+Hacim: 290069.67 mm³
+Minimum Koordinatlar (X,Y,Z): [-100.88386  -74.25651 -173.28012]
+Maksimum Koordinatlar (X,Y,Z): [160.64738  80.71597  77.75818]
+Ağırlık Merkezi (X,Y,Z): [ 34.95802758  -1.90283259 -56.78902251]
